@@ -139,6 +139,8 @@ export function ContactForm() {
             id="contact-name"
             name="name"
             type="text"
+            required
+            aria-required="true"
             autoComplete="name"
             placeholder="e.g. Ahmed Khan"
             aria-invalid={errors.name ? true : undefined}
@@ -160,6 +162,9 @@ export function ContactForm() {
             id="contact-email"
             name="email"
             type="email"
+            required
+            aria-required="true"
+            inputMode="email"
             autoComplete="email"
             placeholder="name@example.com"
             aria-invalid={errors.email ? true : undefined}
@@ -195,6 +200,8 @@ export function ContactForm() {
           id="contact-message"
           name="message"
           rows={6}
+          required
+          aria-required="true"
           placeholder="Tell me about your business and the website you have in mind…"
           aria-invalid={errors.message ? true : undefined}
           aria-describedby={errors.message ? "contact-message-error" : undefined}

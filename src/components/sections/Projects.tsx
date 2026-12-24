@@ -6,7 +6,7 @@ import { FeaturedProjectCard, LearningProjectCard } from "@/components/cards/Pro
 
 export function Projects() {
   return (
-    <section id="projects" className="scroll-mt-24 bg-surface/50 py-20 sm:py-24">
+    <section id="projects" className="scroll-mt-24 bg-surface/50 py-14 sm:py-16">
       <div className="container-site">
         <SectionHeading
           eyebrow="Projects"
@@ -15,26 +15,26 @@ export function Projects() {
           description="Two completed live websites you can visit right now, plus the hands-on labs where I keep building new skills."
         />
 
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-6 sm:auto-rows-fr lg:grid-cols-2">
           {featuredProjects.map((project, index) => (
-            <Reveal key={project.title} delay={index * 0.1}>
+            <Reveal key={project.title} delay={index * 0.1} className="h-full">
               <FeaturedProjectCard project={project} />
             </Reveal>
           ))}
         </div>
 
-        <Reveal className="mt-14">
+        <Reveal className="mt-12">
           <h3 className="text-center font-display text-xl font-bold text-ink">
             Learning Projects
           </h3>
           <p className="mx-auto mt-2 max-w-xl text-center text-sm text-muted">
-            Practical labs and training work — labelled honestly as learning, not client delivery.
+            Practical labs and training work — learning projects, not client delivery.
           </p>
         </Reveal>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-8 grid gap-5 sm:auto-rows-fr sm:grid-cols-2 xl:grid-cols-4">
           {learningProjects.map((project, index) => (
-            <Reveal key={project.title} delay={index * 0.07}>
+            <Reveal key={project.title} delay={index * 0.07} className="h-full">
               <LearningProjectCard project={project} />
             </Reveal>
           ))}

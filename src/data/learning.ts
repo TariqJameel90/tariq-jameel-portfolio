@@ -4,7 +4,7 @@ export const currentFocus = {
   title: "Local SEO",
   status: "In training — my current primary focus",
   description:
-    "Right now I am training in Local SEO: how local businesses get found on Google, and how a website supports that. I practise through audits and hands-on exercises, and I label it honestly as training until I can offer it with real confidence.",
+    "Right now I am training in Local SEO: how local businesses get found on Google, and how a website supports that. I practise through audits and hands-on exercises, and I am training in it until I can offer it with real confidence.",
   practising: [
     "Keyword research for local businesses",
     "On-page SEO basics — titles, headings, and clear service pages",
@@ -50,7 +50,7 @@ export const journeyStages: JourneyStage[] = [
     period: "Now",
     title: "Training in Local SEO",
     description:
-      "My current primary focus is Local SEO, while I keep deepening Linux and DevOps. One focus at a time, with honest labels on everything.",
+      "My current primary focus is Local SEO, while I keep deepening Linux and DevOps. One focus at a time, building step by step.",
   },
 ];
 
@@ -88,8 +88,8 @@ export const howILearn: { title: string; description: string }[] = [
       "A set time every day for one topic, instead of jumping between everything at once.",
   },
   {
-    title: "Honest Skill Labels",
+    title: "Clear About My Work",
     description:
-      "Every skill on this site carries its real level, so my learning stays visible and honest.",
+      "I am clear about what I offer and what I am still training in, so my learning stays visible and honest.",
   },
 ];

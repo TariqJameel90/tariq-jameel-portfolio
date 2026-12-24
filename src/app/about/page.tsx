@@ -88,7 +88,7 @@ export default function AboutPage() {
         </div>
 
         <div className="container-site relative">
-          <div className="max-w-[620px] pb-14 pt-14 sm:pt-16 lg:flex lg:min-h-[620px] lg:flex-col lg:justify-center lg:py-20">
+          <div className="max-w-[620px] pb-10 pt-10 sm:pt-12 lg:flex lg:min-h-[540px] lg:flex-col lg:justify-center lg:py-14">
             <Reveal>
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-muted">
                 {aboutContent.eyebrow}
@@ -133,7 +133,7 @@ export default function AboutPage() {
       </section>
 
       {/* What I do now */}
-      <section className="py-16 sm:py-20">
+      <section className="py-12 sm:py-16">
         <div className="container-site">
           <Reveal className="max-w-3xl">
             <StoryHeading
@@ -181,7 +181,7 @@ export default function AboutPage() {
       </section>
 
       {/* Where I work */}
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <Reveal>
             <StoryHeading
@@ -227,10 +227,10 @@ export default function AboutPage() {
       </section>
 
       {/* Learning + background */}
-      <section className="py-16 sm:py-20">
-        <div className="container-site grid gap-5 lg:grid-cols-[1.25fr_0.75fr]">
+      <section className="py-12 sm:py-16">
+        <div className="container-site grid gap-5 lg:auto-rows-fr lg:grid-cols-[1.25fr_0.75fr]">
           <Reveal className="h-full">
-            <article className="card h-full p-6 sm:p-8">
+            <article className="card flex h-full flex-col p-6 sm:p-8">
               <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-accent/20 to-accent2/20 text-accent">
                 <Search className="h-5 w-5" aria-hidden="true" />
               </span>
@@ -248,16 +248,16 @@ export default function AboutPage() {
               ))}
               <a
                 href="/skills"
-                className="mt-6 inline-flex items-center gap-1.5 font-semibold text-accent underline decoration-gold decoration-2 underline-offset-4 transition hover:text-ink"
+                className="mt-auto inline-flex pt-6 items-center gap-1.5 font-semibold text-accent underline decoration-gold decoration-2 underline-offset-4 transition hover:text-ink"
               >
-                See my skills, honestly labelled
+                See my skills and technologies
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </article>
           </Reveal>
 
           <Reveal delay={0.08} className="h-full">
-            <article className="card h-full p-6 sm:p-8">
+            <article className="card flex h-full flex-col p-6 sm:p-8">
               <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-accent/20 to-accent2/20 text-accent">
                 <GraduationCap className="h-5 w-5" aria-hidden="true" />
               </span>
@@ -279,15 +279,22 @@ export default function AboutPage() {
                   {paragraph}
                 </p>
               ))}
+              <a
+                href="/learning-journey"
+                className="mt-auto inline-flex items-center gap-1.5 pt-6 font-semibold text-accent underline decoration-gold decoration-2 underline-offset-4 transition hover:text-ink"
+              >
+                See my learning journey
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
             </article>
           </Reveal>
         </div>
       </section>
 
       {/* How I work + quick facts */}
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site">
-          <Reveal className="mx-auto mb-12 max-w-2xl text-center">
+          <Reveal className="mx-auto mb-10 max-w-2xl text-center">
             <span className="eyebrow">How I Work</span>
             <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
               Simple Values,{" "}
@@ -297,7 +304,7 @@ export default function AboutPage() {
             </h2>
           </Reveal>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 sm:auto-rows-fr sm:grid-cols-2 lg:grid-cols-4">
             {aboutContent.values.map((value, index) => (
               <Reveal key={value.title} delay={(index % 4) * 0.06} className="h-full">
                 <article className="card h-full p-6">
@@ -314,7 +321,7 @@ export default function AboutPage() {
             ))}
           </div>
 
-          <Reveal className="mx-auto mt-12 max-w-3xl">
+          <Reveal className="mx-auto mt-10 max-w-3xl">
             <div className="card p-6 sm:p-8">
               <h2 className="font-display text-xl font-bold text-ink">
                 Quick Facts{" "}

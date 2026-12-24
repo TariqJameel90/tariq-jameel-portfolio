@@ -12,7 +12,7 @@ interface PageHeroProps {
 export function PageHero({ eyebrow, title, script, children }: PageHeroProps) {
   return (
     <section className="pt-[88px]">
-      <div className="container-site pb-14 pt-14 text-center sm:pt-20">
+      <div className="container-site pb-10 pt-10 text-center sm:pt-14">
         <Reveal className="mx-auto max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-muted">{eyebrow}</p>
           <h1 className="mt-4 font-display text-[2.75rem] font-extrabold leading-[1.06] tracking-tight text-ink sm:text-6xl">

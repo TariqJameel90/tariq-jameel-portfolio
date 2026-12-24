@@ -78,7 +78,7 @@ export default function PrivacyPage() {
         </p>
       </PageHero>
 
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site">
           <Reveal className="mx-auto max-w-3xl">
             <article className="card p-6 sm:p-10">

@@ -45,7 +45,7 @@ export default function ExperiencePage() {
       </PageHero>
 
       {/* Timeline */}
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site">
           <SectionHeading
             eyebrow="Where I Work"
@@ -111,7 +111,7 @@ export default function ExperiencePage() {
       </section>
 
       {/* Proof */}
-      <section className="py-16 sm:py-20">
+      <section className="py-12 sm:py-16">
         <div className="container-site">
           <SectionHeading
             eyebrow="The Proof"
@@ -161,10 +161,10 @@ export default function ExperiencePage() {
       </section>
 
       {/* Education + skills snapshot */}
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site grid gap-5 lg:grid-cols-2">
           <Reveal className="h-full">
-            <article className="card h-full p-6 sm:p-8">
+            <article className="card flex h-full flex-col p-6 sm:p-8">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-accent/20 to-accent2/20 text-accent">
                 <GraduationCap className="h-6 w-6" aria-hidden="true" />
               </span>
@@ -184,18 +184,43 @@ export default function ExperiencePage() {
                 {profile.education.note} It is part of who I am, and it shapes how I work —
                 patience, honesty, and care in every project.
               </p>
+              <dl className="mt-7 space-y-4 border-t border-line/60 pt-6">
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="text-xs font-bold uppercase tracking-[0.16em] text-muted">Institution</dt>
+                  <dd className="text-right font-semibold text-ink">{profile.education.institution}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="text-xs font-bold uppercase tracking-[0.16em] text-muted">Period</dt>
+                  <dd className="text-right font-semibold text-ink">{profile.education.period}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="text-xs font-bold uppercase tracking-[0.16em] text-muted">Location</dt>
+                  <dd className="text-right font-semibold text-ink">{profile.location}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="text-xs font-bold uppercase tracking-[0.16em] text-muted">Current role</dt>
+                  <dd className="text-right font-semibold text-ink">{profile.currentRole}</dd>
+                </div>
+              </dl>
+              <a
+                href="/about"
+                className="mt-auto inline-flex items-center gap-1.5 pt-6 font-semibold text-accent underline decoration-gold decoration-2 underline-offset-4 transition hover:text-ink"
+              >
+                More about me
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
             </article>
           </Reveal>
 
           <Reveal delay={0.08} className="h-full">
-            <article className="card h-full p-6 sm:p-8">
+            <article className="card flex h-full flex-col p-6 sm:p-8">
               <h2 className="font-display text-2xl font-extrabold tracking-tight text-ink">
                 Skills at a{" "}
                 <span className="font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">
                   Glance
                 </span>
               </h2>
-              <ul className="mt-5 space-y-3">
+              <ul className="mt-5 flex flex-1 flex-col justify-evenly gap-3">
                 {skillGroups.map((group) => (
                   <li
                     key={group.title}
@@ -203,10 +228,7 @@ export default function ExperiencePage() {
                   >
                     <span className="font-semibold text-ink">{group.title}</span>
                     <span className="text-right text-sm text-muted">
-                      {group.skills
-                        .filter((s) => s.level === "Practical Experience")
-                        .map((s) => s.name)
-                        .join(", ") || "In training"}
+                      {group.skills.map((s) => s.name).join(", ")}
                     </span>
                   </li>
                 ))}
@@ -215,7 +237,7 @@ export default function ExperiencePage() {
                 href="/skills"
                 className="mt-6 inline-flex items-center gap-1.5 font-semibold text-accent underline decoration-gold decoration-2 underline-offset-4 transition hover:text-ink"
               >
-                See all my skills, honestly labelled
+                See all my skills and technologies
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </article>

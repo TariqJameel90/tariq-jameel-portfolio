@@ -45,39 +45,39 @@ export function Hero() {
             </Reveal>
 
             {/* Portrait inside the first screen on mobile, right after the headline */}
-            <div className="relative -mx-5 mt-5 h-[33svh] min-h-[240px] sm:-mx-8 lg:hidden">
+            <div className="relative -mx-5 mt-2 h-[38svh] min-h-[300px] sm:-mx-8 lg:hidden">
               <Image
                 src={profile.portrait}
                 alt={profile.portraitAlt}
                 fill
                 priority
                 sizes="100vw"
-                className="object-cover object-[50%_10%]"
+                className="object-cover object-[50%_20%]"
               />
               <div
-                className="pointer-events-none absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-bg to-transparent"
+                className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-bg to-transparent"
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-bg to-transparent"
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-bg to-transparent"
                 aria-hidden="true"
               />
             </div>
 
             <Reveal delay={0.1}>
-              <p className="mt-6 text-[1.05rem] font-semibold leading-relaxed text-ink lg:mt-[3.2svh] lg:text-[clamp(1rem,min(1.35vw,2.3svh),1.22rem)]">
+              <p className="mt-3 text-[1.05rem] font-semibold leading-relaxed text-ink lg:mt-[3.2svh] lg:text-[clamp(1rem,min(1.35vw,2.3svh),1.22rem)]">
                 You don&rsquo;t need a complicated website.
                 <span className="block">
                   You need a clear, professional website that helps customers trust your business.
                 </span>
               </p>
-              <p className="mt-5 font-display text-[1.05rem] font-bold text-ink lg:mt-[2.4svh] lg:max-w-[520px] lg:text-[clamp(1rem,min(1.35vw,2.3svh),1.22rem)]">
+              <p className="mt-3 font-display text-[1.05rem] font-bold text-ink lg:mt-[2.4svh] lg:max-w-[520px] lg:text-[clamp(1rem,min(1.35vw,2.3svh),1.22rem)]">
                 WordPress Development, Maintenance &amp; Local SEO in Training
               </p>
             </Reveal>
 
             <Reveal delay={0.2}>
-              <div className="mt-6 lg:mt-[3.4svh]">
+              <div className="mt-4 lg:mt-[3.4svh]">
                 <a
                   href="/services"
                   className="inline-flex items-center gap-2.5 rounded-full bg-gold px-8 py-3.5 font-display text-[15px] font-bold text-[#241b08] shadow-glow transition hover:brightness-105"
@@ -111,7 +111,7 @@ export function Hero() {
               Why Tariq?
             </p>
             <h2 className="mt-3 font-display text-4xl font-extrabold leading-tight tracking-tight text-ink sm:text-[2.75rem]">
-              Practical Experience.
+              Real Websites.
               <span className="block font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">
                 An Honest Perspective.
               </span>

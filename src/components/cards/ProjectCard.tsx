@@ -3,7 +3,7 @@ import type { Project } from "@/data/projects";
 
 export function FeaturedProjectCard({ project, detailed = false }: { project: Project; detailed?: boolean }) {
   return (
-    <article className="card group overflow-hidden transition hover:border-accent/50">
+    <article className="card group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
       <div className="relative overflow-hidden bg-gradient-to-br from-accent/25 via-surface to-accent2/25 px-7 py-9">
         <div className="hero-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
         <div className="relative flex items-start justify-between gap-4">
@@ -23,7 +23,7 @@ export function FeaturedProjectCard({ project, detailed = false }: { project: Pr
         </p>
       </div>
 
-      <div className="p-7">
+      <div className="flex flex-1 flex-col p-7">
         <h3 className="font-display text-xl font-bold text-ink">{project.title}</h3>
         <p className="mt-2.5 text-sm leading-relaxed text-muted">{project.description}</p>
         <p className="mt-3 text-sm font-semibold text-ink">{project.role}</p>
@@ -39,7 +39,7 @@ export function FeaturedProjectCard({ project, detailed = false }: { project: Pr
           </ul>
         ) : null}
 
-        <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies used">
+        <ul className="mb-7 mt-5 flex flex-wrap gap-2" aria-label="Technologies used">
           {project.technologies.map((tech) => (
             <li
               key={tech}
@@ -57,8 +57,8 @@ export function FeaturedProjectCard({ project, detailed = false }: { project: Pr
             rel="noopener noreferrer"
             className={
               detailed
-                ? "mt-7 inline-flex items-center gap-2.5 rounded-full bg-gold px-7 py-3.5 font-display text-base font-bold text-[#241b08] shadow-glow transition hover:brightness-105"
-                : "mt-6 inline-flex items-center gap-1.5 font-display text-sm font-bold text-accent transition hover:gap-2.5"
+                ? "mt-auto inline-flex items-center gap-2.5 self-start rounded-full bg-gold px-7 py-3.5 font-display text-base font-bold text-[#241b08] shadow-glow transition hover:brightness-105"
+                : "mt-auto inline-flex items-center gap-1.5 self-start font-display text-sm font-bold text-accent transition hover:gap-2.5"
             }
           >
             Visit live website
@@ -76,7 +76,7 @@ export function FeaturedProjectCard({ project, detailed = false }: { project: Pr
 
 export function LearningProjectCard({ project }: { project: Project }) {
   return (
-    <article className="card h-full p-6 transition hover:border-accent2/50">
+    <article className="card flex h-full flex-col p-6 transition hover:border-accent2/50">
       <div className="flex items-start justify-between gap-3">
         <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent2/10 text-accent2">
           <FlaskConical className="h-5 w-5" aria-hidden="true" />
@@ -96,7 +96,7 @@ export function LearningProjectCard({ project }: { project: Project }) {
           {project.learningFocus}
         </p>
       ) : null}
-      <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Technologies used">
+      <ul className="mt-auto flex flex-wrap gap-1.5 pt-4" aria-label="Technologies used">
         {project.technologies.map((tech) => (
           <li
             key={tech}

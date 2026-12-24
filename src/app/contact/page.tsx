@@ -36,7 +36,7 @@ const contactLinks = [
 const honestyNotes = [
   "No listed prices — every project is quoted for its own scope, after we talk.",
   "I reply personally. I will not promise a response time I cannot keep.",
-  "Local SEO is my current training focus, so I label it honestly and will tell you plainly what I can and cannot do yet.",
+  "Local SEO is my current training focus, and I will tell you plainly what I can and cannot do yet.",
 ];
 
 export default function ContactPage() {
@@ -49,11 +49,11 @@ export default function ContactPage() {
         </p>
       </PageHero>
 
-      <section className="bg-surface/50 py-16 sm:py-20">
-        <div className="container-site grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+      <section className="bg-surface/50 py-12 sm:py-16">
+        <div className="container-site grid gap-8 lg:auto-rows-fr lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
           {/* Contact details */}
-          <Reveal>
-            <article className="card p-6 sm:p-8">
+          <Reveal className="h-full">
+            <article className="card flex h-full flex-col p-6 sm:p-8">
               <h2 className="font-display text-2xl font-extrabold tracking-tight text-ink">
                 Contact{" "}
                 <span className="font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">
@@ -61,7 +61,7 @@ export default function ContactPage() {
                 </span>
               </h2>
 
-              <ul className="mt-6 space-y-5">
+              <ul className="mt-6 flex flex-1 flex-col justify-evenly gap-5">
                 <li>
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted">Email</p>
                   <a
@@ -91,8 +91,7 @@ export default function ContactPage() {
                   <p className="mt-1 inline-flex items-start gap-1.5 text-sm leading-relaxed text-muted">
                     <Search className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
                     <span>
-                      Currently training in Local SEO — happy to help with audits and basics,
-                      honestly labelled.
+                      Currently training in Local SEO — happy to help with audits and basics.
                     </span>
                   </p>
                 </li>
@@ -101,7 +100,7 @@ export default function ContactPage() {
               <h3 className="mt-8 font-display text-sm font-bold uppercase tracking-[0.14em] text-ink">
                 Find Me Online
               </h3>
-              <ul className="mt-3 flex flex-wrap gap-3" aria-label="Social profiles">
+              <ul className="mb-8 mt-3 flex flex-wrap gap-3" aria-label="Social profiles">
                 {contactLinks.map(({ label, href, Icon }) => (
                   <li key={label}>
                     <a
@@ -118,7 +117,7 @@ export default function ContactPage() {
                 ))}
               </ul>
 
-              <div className="mt-8 border-t border-line/60 pt-6">
+              <div className="mt-auto border-t border-line/60 pt-6">
                 <h3 className="font-display text-sm font-bold uppercase tracking-[0.14em] text-ink">
                   Before You Write
                 </h3>
@@ -135,8 +134,8 @@ export default function ContactPage() {
           </Reveal>
 
           {/* Form */}
-          <Reveal delay={0.08}>
-            <article className="card p-6 sm:p-8">
+          <Reveal delay={0.08} className="h-full">
+            <article className="card h-full p-6 sm:p-8">
               <h2 className="font-display text-2xl font-extrabold tracking-tight text-ink">
                 Send a{" "}
                 <span className="font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">

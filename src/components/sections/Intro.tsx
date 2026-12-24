@@ -22,7 +22,7 @@ const pillars = [
 
 export function Intro() {
   return (
-    <section id="about" className="scroll-mt-24 py-20 sm:py-24">
+    <section id="about" className="scroll-mt-24 py-14 sm:py-16">
       <div className="container-site grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
         <Reveal>
           <span className="eyebrow">About Me</span>

@@ -24,10 +24,10 @@
   --card: 23 32 51; /* #172033 */
   --ink: 248 250 252; /* #F8FAFC */
   --muted: 167 176 192; /* #A7B0C0 */
-  --accent: 56 189 248; /* #38BDF8 */
-  --accent2: 129 140 248; /* #818CF8 */
+  --accent: 212 175 105; /* #D4AF69 gold, matches brand */
+  --accent2: 190 155 90; /* #BE9B5A bronze */
   --gold: 212 175 105; /* #D4AF69 */
-  --on-accent: 8 47 73;
+  --on-accent: 36 27 8; /* dark brown on gold */
   --line: 41 52 73; /* #293449 */
   color-scheme: dark;
 }

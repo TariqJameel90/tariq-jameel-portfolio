@@ -8,7 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const description =
-  "Tariq Jameel's learning journey — currently training in Local SEO, building Linux, Docker, Kubernetes, and networking skills in hands-on labs, one focus at a time with honest skill labels.";
+  "Tariq Jameel's learning journey — currently training in Local SEO, building Linux, Docker, Kubernetes, and networking skills in hands-on labs, one focus at a time.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/learning-journey" },
@@ -34,14 +34,14 @@ export default function LearningJourneyPage() {
     <>
       <PageHero eyebrow="Learning Journey" title="One Focus at a" script="Time">
         <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted">
-          I am building my career in the open: focused learning every day, hands-on labs, and
-          honest labels on every skill. This page shows where I have been, what I am training in
+          I am building my career in the open: focused learning every day and hands-on labs.
+          This page shows where I have been, what I am training in
           now, and where I am heading — as goals, not promises.
         </p>
       </PageHero>
 
       {/* Current primary focus */}
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site">
           <Reveal className="mx-auto max-w-4xl">
             <article className="card border-gold/40 p-6 sm:p-10">
@@ -80,7 +80,7 @@ export default function LearningJourneyPage() {
       </section>
 
       {/* Journey stages */}
-      <section className="py-16 sm:py-20">
+      <section className="py-12 sm:py-16">
         <div className="container-site">
           <SectionHeading
             eyebrow="The Journey So Far"
@@ -115,22 +115,22 @@ export default function LearningJourneyPage() {
       </section>
 
       {/* Hands-on labs */}
-      <section className="bg-surface/50 py-16 sm:py-20">
+      <section className="bg-surface/50 py-12 sm:py-16">
         <div className="container-site">
           <SectionHeading
             eyebrow="Hands-On Labs"
             title="Learning by"
             script="Building"
-            description="The labs where I practise — honestly labelled as learning projects, not client work."
+            description="The labs where I practise — learning projects, not client work."
           />
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="grid gap-5 sm:auto-rows-fr sm:grid-cols-2">
             {learningProjects.map((project, index) => (
               <Reveal key={project.title} delay={(index % 2) * 0.08} className="h-full">
                 <article className="card flex h-full items-start gap-4 p-6 transition hover:border-accent/50">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-accent/20 to-accent2/20 text-accent">
                     <FlaskConical className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <div>
+                  <div className="flex h-full flex-col">
                     <h3 className="font-display font-bold text-ink">
                       {project.title}
                       <span className="ml-2 align-middle text-xs font-bold uppercase tracking-[0.14em] text-accent">
@@ -140,7 +140,7 @@ export default function LearningJourneyPage() {
                     <p className="mt-1.5 text-sm leading-relaxed text-muted">
                       {project.learningFocus ?? project.description}
                     </p>
-                    <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Technologies">
+                    <ul className="mt-auto flex flex-wrap gap-1.5 pt-3" aria-label="Technologies">
                       {project.technologies.map((tech) => (
                         <li
                           key={tech}
@@ -168,7 +168,7 @@ export default function LearningJourneyPage() {
       </section>
 
       {/* How I learn + next goals */}
-      <section className="py-16 sm:py-20">
+      <section className="py-12 sm:py-16">
         <div className="container-site grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <Reveal>
@@ -199,7 +199,7 @@ export default function LearningJourneyPage() {
                 href="/skills"
                 className="inline-flex items-center gap-1.5 font-semibold text-accent underline decoration-gold decoration-2 underline-offset-4 transition hover:text-ink"
               >
-                See my skills and their honest labels
+                See my skills and technologies
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </Reveal>

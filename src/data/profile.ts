@@ -5,11 +5,13 @@ export const profile = {
     "WordPress & Web Developer | Local SEO Specialist in Training | Linux & DevOps Enthusiast",
   location: "Pakistan",
   email: "tariq900662@gmail.com",
-  portrait: "/images/ChatGPT Image Jul 30, 2026, 11_46_44 AM.png",
+  /* URL-encoded: the raw filename has spaces/commas, which breaks the
+     local Next.js image optimizer (400). Encoded form works locally and on Vercel. */
+  portrait: "/images/ChatGPT%20Image%20Jul%2030%2C%202026%2C%2011_46_44%20AM.png",
   portraitAlt: "Portrait of Tariq Jameel",
   heroHeading: "Building Digital Experiences Through Technology & Innovation.",
   heroText:
-    "I am Tariq Jameel, a WordPress and Web Developer exploring Local SEO, Linux, DevOps, and modern software technologies.",
+    "I am Tariq Jameel, a WordPress and Web Developer working with Local SEO, Linux, DevOps, and modern software technologies.",
   intro: [
     "I am a technology enthusiast and web developer interested in building modern websites, improving online visibility, and working with Linux-based infrastructure and DevOps technologies.",
     "My experience includes WordPress development, Elementor, WooCommerce, website configuration, Linux administration, Docker, Kubernetes labs, and networking fundamentals. I am currently developing my expertise in Local SEO and helping businesses improve their online presence.",

@@ -74,7 +74,7 @@ export const services: Service[] = [
     title: "Local SEO",
     status: "In training",
     description:
-      "I am currently training in Local SEO. I can help with audits and on-page basics while I build deeper expertise — honestly labelled.",
+      "I am currently training in Local SEO. I can help with audits and on-page basics while I build deeper expertise.",
     items: [
       "Local SEO audits",
       "Keyword research",

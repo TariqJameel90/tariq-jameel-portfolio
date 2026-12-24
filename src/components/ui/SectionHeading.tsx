@@ -9,9 +9,9 @@ interface SectionHeadingProps {
 
 export function SectionHeading({ eyebrow, title, script, description }: SectionHeadingProps) {
   return (
-    <Reveal className="mx-auto mb-12 max-w-2xl text-center sm:mb-14">
+    <Reveal className="mx-auto mb-8 max-w-2xl text-center sm:mb-10">
       <span className="eyebrow">{eyebrow}</span>
-      <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
+      <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
         {title}
         {script ? (
           <span className="font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">
@@ -21,7 +21,7 @@ export function SectionHeading({ eyebrow, title, script, description }: SectionH
         ) : null}
       </h2>
       {description ? (
-        <p className="mt-4 text-base leading-relaxed text-muted">{description}</p>
+        <p className="mt-3 text-base leading-relaxed text-muted">{description}</p>
       ) : null}
     </Reveal>
   );

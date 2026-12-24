@@ -29,7 +29,7 @@ export const aboutContent = {
     script: "Then Deeper Tech",
     paragraphs: [
       "Local SEO is my current primary learning focus. I am training in keyword research, on-page and technical SEO basics, Google Search Console, and Google Business Profile — learning how local businesses get found on Google, through audits and practical exercises.",
-      "Alongside that, I keep building hands-on labs: Linux and Docker practice, a Kubernetes home lab, and networking labs with GNS3. These are learning projects, and I label them that way — they are how I grow, not services I sell as an expert.",
+      "Alongside that, I keep building hands-on labs: Linux and Docker practice, a Kubernetes home lab, and networking labs with GNS3. These are learning projects — they are how I grow, not services I sell as an expert.",
     ],
   },
   background: {

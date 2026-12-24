@@ -5,10 +5,10 @@ import { SocialLinks } from "@/components/ui/SocialLinks";
 
 export function ContactCta() {
   return (
-    <section id="contact" className="scroll-mt-24 pb-24 pt-4 sm:pb-28">
+    <section id="contact" className="scroll-mt-24 pb-16 pt-2 sm:pb-20">
       <div className="container-site">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2rem] border border-accent/25 bg-gradient-to-br from-surface via-card to-surface px-6 py-14 text-center sm:px-12 sm:py-16">
+          <div className="relative overflow-hidden rounded-[2rem] border border-accent/25 bg-gradient-to-br from-surface via-card to-surface px-6 py-12 text-center sm:px-12 sm:py-14">
             <div className="hero-grid pointer-events-none absolute inset-0 opacity-50" aria-hidden="true" />
             <div className="relative mx-auto max-w-2xl">
               <span className="eyebrow">Contact</span>
