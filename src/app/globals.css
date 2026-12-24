@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens — warm cream + gold is the default brand theme */
+:root,
+:root[data-theme="light"] {
+  --bg: 250 246 239; /* #FAF6EF cream */
+  --surface: 243 235 221; /* #F3EBDD deeper cream */
+  --card: 255 255 255;
+  --ink: 28 25 23; /* #1C1917 */
+  --muted: 87 83 78; /* #57534E */
+  --accent: 138 109 47; /* #8A6D2F dark gold, readable small text on cream */
+  --accent2: 124 94 36; /* #7C5E24 bronze */
+  --gold: 168 131 66; /* #A88342 gold for large script + buttons (3.25:1 on cream) */
+  --on-accent: 255 255 255;
+  --line: 231 220 199; /* #E7DCC7 */
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: 11 16 32; /* #0B1020 */
+  --surface: 17 24 39; /* #111827 */
+  --card: 23 32 51; /* #172033 */
+  --ink: 248 250 252; /* #F8FAFC */
+  --muted: 167 176 192; /* #A7B0C0 */
+  --accent: 56 189 248; /* #38BDF8 */
+  --accent2: 129 140 248; /* #818CF8 */
+  --gold: 212 175 105; /* #D4AF69 */
+  --on-accent: 8 47 73;
+  --line: 41 52 73; /* #293449 */
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--ink));
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.35);
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8;
+  }
+  .card {
+    @apply rounded-3xl border border-line bg-card shadow-card;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 font-display text-sm font-bold text-onaccent transition hover:brightness-110;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-card/70 px-7 py-3.5 font-display text-sm font-bold text-ink transition hover:border-accent/60 hover:text-accent;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.22em] text-accent;
+  }
+}
+
+.gradient-text {
+  color: rgb(var(--accent));
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgb(var(--line) / 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--line) / 0.35) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 30%, transparent 75%);
+}
+
+/* Entrance animation (CSS only; content ends fully visible) */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: reveal-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: none;
+  }
+}
