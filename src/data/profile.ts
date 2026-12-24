@@ -5,7 +5,7 @@ export const profile = {
     "WordPress & Web Developer | Local SEO Specialist in Training | Linux & DevOps Enthusiast",
   location: "Pakistan",
   email: "tariq900662@gmail.com",
-  portrait: "/images/tariq-jameel-portrait.jpg",
+  portrait: "/images/ChatGPT Image Jul 30, 2026, 11_46_44 AM.png",
   portraitAlt: "Portrait of Tariq Jameel",
   heroHeading: "Building Digital Experiences Through Technology & Innovation.",
   heroText:
