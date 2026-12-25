@@ -66,29 +66,29 @@ export default function AboutPage() {
 
   return (
     <>
-      {/* Hero — same layout language as the homepage */}
-      <section className="relative overflow-hidden pt-[88px]">
-        <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[54%] lg:block">
+      {/* Hero — portrait layout identical to the homepage hero on laptop/desktop */}
+      <section className="relative overflow-hidden pt-[88px] lg:h-[100svh] lg:min-h-[620px] lg:pt-0">
+        <div className="pointer-events-none absolute bottom-0 right-0 top-[96px] hidden w-[47%] lg:block">
           <Image
             src={profile.portrait}
             alt={profile.portraitAlt}
             fill
             priority
-            sizes="54vw"
-            className="object-cover object-[50%_12%]"
+            sizes="47vw"
+            className="-scale-x-100 object-cover object-[50%_0%]"
             style={{
               maskImage:
-                "linear-gradient(to right, transparent 0%, black 30%), linear-gradient(to top, transparent 0%, black 12%)",
+                "linear-gradient(to left, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(to right, transparent 0%, black 30%), linear-gradient(to top, transparent 0%, black 12%)",
+                "linear-gradient(to left, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
               WebkitMaskComposite: "source-in",
             }}
           />
         </div>
 
-        <div className="container-site relative">
-          <div className="max-w-[620px] pb-10 pt-10 sm:pt-12 lg:flex lg:min-h-[540px] lg:flex-col lg:justify-center lg:py-14">
+        <div className="container-site relative lg:mx-auto lg:flex lg:h-full lg:w-full lg:max-w-[1600px] lg:flex-col lg:px-[6vw]">
+          <div className="max-w-[620px] pb-10 pt-10 sm:pt-12 lg:flex lg:h-full lg:max-w-[600px] lg:flex-col lg:justify-center lg:pb-[4svh] lg:pt-[88px]">
             <Reveal>
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-muted">
                 {aboutContent.eyebrow}
@@ -115,14 +115,14 @@ export default function AboutPage() {
             </Reveal>
           </div>
 
-          <div className="relative -mx-5 h-[460px] sm:-mx-8 sm:h-[540px] lg:hidden">
+          <div className="relative -mx-5 mt-4 h-[410px] sm:-mx-8 sm:h-[480px] lg:hidden">
             <Image
               src={profile.portrait}
               alt={profile.portraitAlt}
               fill
               priority
               sizes="100vw"
-              className="object-cover object-[50%_12%]"
+              className="-scale-x-100 object-cover object-[50%_12%]"
             />
             <div
               className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-bg to-transparent"

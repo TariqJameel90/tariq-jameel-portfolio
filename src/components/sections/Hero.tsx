@@ -13,20 +13,20 @@ export function Hero() {
         className="relative overflow-hidden pt-[88px] lg:h-[100svh] lg:pt-0 lg:min-h-[620px]"
       >
         {/* Large portrait on the right, fading into the cream background */}
-        <div className="pointer-events-none absolute bottom-0 right-0 top-[104px] hidden w-[47%] lg:block">
+        <div className="pointer-events-none absolute bottom-0 right-0 top-[96px] hidden w-[47%] lg:block">
           <Image
             src={profile.portrait}
             alt={profile.portraitAlt}
             fill
             priority
             sizes="47vw"
-            className="object-cover object-[50%_6%]"
+            className="-scale-x-100 object-cover object-[50%_0%]"
             style={{
               maskImage:
-                "linear-gradient(to right, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
+                "linear-gradient(to left, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(to right, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
+                "linear-gradient(to left, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
               WebkitMaskComposite: "source-in",
             }}
           />
@@ -52,7 +52,7 @@ export function Hero() {
                 fill
                 priority
                 sizes="100vw"
-                className="object-cover object-[50%_20%]"
+                className="-scale-x-100 object-cover object-[50%_20%]"
               />
               <div
                 className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-bg to-transparent"
