@@ -10,7 +10,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const description =
-  "Tariq Jameel's experience — WordPress / Web Development Internship at Inara Technologies from February 2026, DevOps Trainee since May 2026, and two complete live WordPress websites built by him.";
+  "Tariq Jameel's experience — WordPress / Web Development Internship at Inara Technologies from February 2026, DevOps since May 2026, and two complete live WordPress websites built by him.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/experience" },
@@ -39,7 +39,7 @@ export default function ExperiencePage() {
       <PageHero eyebrow="My Experience" title="Learning by" script="Doing Real Work">
         <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted">
           My experience is young, and I say so plainly. What I have is real: complete websites
-          built and live, a role that grew from WordPress internship to DevOps training, and
+          built and live, a role that grew from WordPress internship to DevOps work, and
           focused learning every day.
         </p>
       </PageHero>
@@ -51,7 +51,7 @@ export default function ExperiencePage() {
             eyebrow="Where I Work"
             title="Inara Technologies,"
             script="Step by Step"
-            description="One company, two roles — from building WordPress websites to training in Linux and DevOps."
+            description="One company, two roles — from building WordPress websites to Linux and DevOps work."
           />
 
           <ol className="relative mx-auto max-w-3xl space-y-6 border-l-2 border-line pl-6 sm:pl-10">

@@ -10,13 +10,13 @@ const pillars = [
   },
   {
     Icon: BookOpenCheck,
-    title: "Local SEO, in Training",
-    text: "Learning how local businesses get found on Google, through audits, keyword research, and on-page practice.",
+    title: "Local SEO",
+    text: "Helping local businesses get found on Google, through audits, keyword research, and on-page optimization.",
   },
   {
     Icon: Layers,
     title: "Linux & DevOps",
-    text: "Hands-on with Linux, Docker, and Kubernetes labs while training as a DevOps Trainee at Inara Technologies.",
+    text: "Hands-on with Linux, Docker, and Kubernetes, working in DevOps at Inara Technologies.",
   },
 ];
 

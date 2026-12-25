@@ -24,9 +24,9 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: "Local SEO (In Training)",
+    title: "Local SEO",
     summary:
-      "My current primary learning focus — training through audits and practical exercises, not yet offered as an expert service.",
+      "Local SEO work for businesses: audits, keyword research, on-page optimization, and Google Business Profile.",
     icon: "search",
     skills: [
       { name: "Keyword Research" },
@@ -39,7 +39,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Linux & DevOps",
-    summary: "Hands-on labs and trainee work with Linux systems and containers.",
+    summary: "Hands-on work with Linux systems, Docker, and containers.",
     icon: "terminal",
     skills: [
       { name: "Linux Mint / Ubuntu" },

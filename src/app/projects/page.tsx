@@ -83,11 +83,11 @@ export default function ProjectsPage() {
             <h2 className="mt-5 font-display text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
               Hands-On Labs,{" "}
               <span className="font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">
-                Still Learning
+                Real Practice
               </span>
             </h2>
             <p className="mt-4 leading-relaxed text-muted">
-              Practical labs and training work — learning projects, not client delivery. This is how I build new skills: by practising, every week.
+              Practical labs and hands-on work — learning projects, not client delivery. This is how I build new skills: by practising, every week.
             </p>
           </Reveal>
 

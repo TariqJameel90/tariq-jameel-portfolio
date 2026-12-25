@@ -12,7 +12,7 @@ export function Services() {
           eyebrow="Services"
           title="What I Can Do"
           script="For You"
-          description="WordPress development and maintenance are available now. Local SEO is in training — you always know exactly what you are hiring."
+          description="WordPress development, maintenance, and Local SEO — clear, practical work, stated plainly so you always know exactly what you are hiring."
         />
         <div className="grid gap-5 sm:auto-rows-fr sm:grid-cols-2 xl:grid-cols-4">
           {services.map((service, index) => (

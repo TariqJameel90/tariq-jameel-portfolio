@@ -7,7 +7,7 @@ import { profile } from "@/data/profile";
 const serviceOptions = [
   "WordPress Website Development",
   "Website Maintenance & Updates",
-  "Local SEO (in training)",
+  "Local SEO",
   "Basic Linux & Docker Assistance",
   "Something else",
 ] as const;

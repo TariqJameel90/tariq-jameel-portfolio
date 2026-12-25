@@ -18,7 +18,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SocialLinks } from "@/components/ui/SocialLinks";
 
 const description =
-  "About Tariq Jameel — WordPress & Web Developer in Pakistan, training in Local SEO and working as a DevOps Trainee at Inara Technologies. Builder of the Ilm Spring and RAXHA Technologies websites.";
+  "About Tariq Jameel — WordPress & Web Developer and Local SEO Specialist in Pakistan, working in DevOps at Inara Technologies. Builder of the Ilm Spring and RAXHA Technologies websites.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/about" },

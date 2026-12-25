@@ -11,7 +11,7 @@ export function Experience() {
           eyebrow="Experience"
           title="My Professional Journey"
           script="So Far"
-          description="From a WordPress internship to DevOps training — practical work, step by step."
+          description="From a WordPress internship to DevOps work — practical work, step by step."
         />
 
         <ol className="relative mx-5 max-w-3xl space-y-6 border-l border-line pl-10 sm:mx-auto sm:pl-14">

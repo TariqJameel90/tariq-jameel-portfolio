@@ -7,7 +7,7 @@ import { CtaStrip } from "@/components/ui/CtaStrip";
 import { Reveal } from "@/components/ui/Reveal";
 
 const description =
-  "Services by Tariq Jameel: complete WordPress website development and website maintenance available now, Local SEO in training, and basic Linux & Docker assistance. Contact for a quote.";
+  "Services by Tariq Jameel: complete WordPress website development, website maintenance, Local SEO, and basic Linux & Docker assistance. Contact for a quote.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services" },
@@ -45,8 +45,7 @@ export default function ServicesPage() {
               </span>
             </h1>
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted">
-              Clear, practical WordPress websites. What is available now, and what I am still
-              training in, is stated plainly — so you always know exactly what you are hiring.
+              Clear, practical WordPress websites and Local SEO work — stated plainly, so you always know exactly what you are hiring.
             </p>
             <p className="mt-6 text-sm font-semibold uppercase tracking-[0.14em] text-ink">
               No listed prices — every project is quoted for its own scope.

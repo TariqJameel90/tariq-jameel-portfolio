@@ -2,7 +2,7 @@ export const profile = {
   name: "Tariq Jameel",
   initials: "TJ",
   title:
-    "WordPress & Web Developer | Local SEO Specialist in Training | Linux & DevOps Enthusiast",
+    "WordPress & Web Developer | Local SEO Specialist | Linux & DevOps",
   location: "Pakistan",
   email: "tariq900662@gmail.com",
   /* URL-encoded: the raw filename has spaces/commas, which breaks the
@@ -13,8 +13,8 @@ export const profile = {
   heroText:
     "I am Tariq Jameel, a WordPress and Web Developer working with Local SEO, Linux, DevOps, and modern software technologies.",
   intro: [
-    "I am a technology enthusiast and web developer interested in building modern websites, improving online visibility, and working with Linux-based infrastructure and DevOps technologies.",
-    "My experience includes WordPress development, Elementor, WooCommerce, website configuration, Linux administration, Docker, Kubernetes labs, and networking fundamentals. I am currently developing my expertise in Local SEO and helping businesses improve their online presence.",
+    "I am a web developer building modern websites, improving online visibility, and working with Linux-based infrastructure and DevOps technologies.",
+    "My experience includes WordPress development, Elementor, WooCommerce, website configuration, Linux administration, Docker, Kubernetes labs, and networking fundamentals. I work in Local SEO — audits, keyword research, and Google Business Profile — helping businesses improve their online presence.",
     "I believe in continuous learning, practical implementation, and building useful digital solutions.",
   ],
   education: {
@@ -27,8 +27,8 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/tariqjameel7015/",
     fiverr: "https://www.fiverr.com/sellers/daliytaq/",
   },
-  currentRole: "DevOps Trainee at Inara Technologies",
-  currentFocus: "Local SEO (in training)",
+  currentRole: "DevOps at Inara Technologies",
+  currentFocus: "Local SEO",
   heroTags: ["WordPress", "Elementor", "Local SEO", "Linux", "Docker", "DevOps"],
 } as const;
 

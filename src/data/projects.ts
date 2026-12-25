@@ -89,10 +89,10 @@ export const learningProjects: Project[] = [
     category: "SEO",
     status: "Learning Project",
     description:
-      "Practical Local SEO learning: business audits, keyword research, and optimization exercises.",
-    role: "Ongoing training and practice.",
+      "Practical Local SEO work: business audits, keyword research, and optimization.",
+    role: "Ongoing Local SEO work and practice.",
     technologies: ["Google Search Console", "Google Business Profile", "Keyword Research"],
     learningFocus:
-      "Audits, keyword research, and on-page optimization exercises — my current primary training focus.",
+      "Audits, keyword research, and on-page optimization work for local businesses.",
   },
 ];

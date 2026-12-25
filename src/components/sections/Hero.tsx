@@ -72,7 +72,7 @@ export function Hero() {
                 </span>
               </p>
               <p className="mt-3 font-display text-[1.05rem] font-bold text-ink lg:mt-[2.4svh] lg:max-w-[520px] lg:text-[clamp(1rem,min(1.35vw,2.3svh),1.22rem)]">
-                WordPress Development, Maintenance &amp; Local SEO in Training
+                WordPress Development, Maintenance &amp; Local SEO
               </p>
             </Reveal>
 

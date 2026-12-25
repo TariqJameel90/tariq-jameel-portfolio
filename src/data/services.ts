@@ -1,6 +1,6 @@
 export interface Service {
   title: string;
-  status: "Available now" | "In training" | "Basic assistance";
+  status: "Available now" | "Basic assistance";
   description: string;
   /** Short checklist shown on the homepage card. */
   items: string[];
@@ -72,9 +72,9 @@ export const services: Service[] = [
   },
   {
     title: "Local SEO",
-    status: "In training",
+    status: "Available now",
     description:
-      "I am currently training in Local SEO. I can help with audits and on-page basics while I build deeper expertise.",
+      "Local SEO work that helps local businesses get found on Google — audits, keyword research, on-page optimization, and Google Business Profile.",
     items: [
       "Local SEO audits",
       "Keyword research",
@@ -83,17 +83,17 @@ export const services: Service[] = [
       "Local SEO strategy basics",
     ],
     longDescription:
-      "Local SEO is my current primary learning focus, and I am honest about that: I am in training, not an expert yet. While I build deeper expertise, I can help with audits and the basics — and I will always tell you clearly what I can and cannot do at my current level.",
+      "I do Local SEO work for local businesses: audits that show where your site stands, keyword research for your services, on-page optimization, and Google Business Profile work — practical steps that help customers find you on Google.",
     includes: [
-      "Basic local SEO audits — a clear look at where your site stands",
-      "Keyword research basics for your local services",
-      "On-page basics — titles, headings, and page content",
-      "Technical basics checks",
-      "Google Search Console setup and basic checks",
-      "Google Business Profile basics",
+      "Local SEO audits — a clear look at where your site stands",
+      "Keyword research for your local services",
+      "On-page optimization — titles, headings, and page content",
+      "Technical SEO checks",
+      "Google Search Console setup and checks",
+      "Google Business Profile optimization",
     ],
     whoItsFor:
-      "Local businesses that want an honest starting point for being found on Google, from someone actively training in Local SEO.",
+      "Local businesses that want to be found on Google by customers in their area.",
     icon: "mapPin",
   },
   {
@@ -108,7 +108,7 @@ export const services: Service[] = [
       "Basic container troubleshooting",
     ],
     longDescription:
-      "As a DevOps Trainee, I practise Linux and Docker every week in my own labs. I can offer basic, practice-level help with setup and learning support — clearly scoped as basic assistance, not enterprise DevOps consulting.",
+      "I work with Linux and Docker every week, at Inara Technologies and in my own labs. I can offer basic, practice-level help with setup and learning support — clearly scoped as basic assistance, not enterprise DevOps consulting.",
     includes: [
       "Basic Linux setup and everyday commands",
       "Docker installation and first containers",

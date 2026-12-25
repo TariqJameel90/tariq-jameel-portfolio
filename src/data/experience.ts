@@ -10,12 +10,12 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
-    role: "DevOps Trainee",
+    role: "DevOps",
     company: "Inara Technologies",
     period: "May 2026 – Present",
     current: true,
     description:
-      "Training and working with Linux-based infrastructure, Docker, Kubernetes labs, and networking fundamentals.",
+      "Working with Linux-based infrastructure, Docker, Kubernetes labs, and networking fundamentals.",
     focusAreas: [
       "Linux administration fundamentals (Ubuntu / Linux Mint)",
       "Docker and Docker Compose practice on Linux",

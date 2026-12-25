@@ -11,7 +11,6 @@ export const serviceIcons: Record<Service["icon"], typeof LayoutTemplate> = {
 
 export const serviceStatusStyles: Record<Service["status"], string> = {
   "Available now": "border-emerald-400/30 bg-emerald-400/10 text-emerald-700 dark:text-emerald-300",
-  "In training": "border-accent2/40 bg-accent2/10 text-accent2",
   "Basic assistance": "border-accent/30 bg-accent/10 text-accent",
 };
 

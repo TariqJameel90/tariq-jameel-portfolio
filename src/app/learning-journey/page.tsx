@@ -8,7 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const description =
-  "Tariq Jameel's learning journey — currently training in Local SEO, building Linux, Docker, Kubernetes, and networking skills in hands-on labs, one focus at a time.";
+  "Tariq Jameel's journey — Local SEO work, and Linux, Docker, Kubernetes, and networking skills built in hands-on labs, one focus at a time.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/learning-journey" },
@@ -35,7 +35,7 @@ export default function LearningJourneyPage() {
       <PageHero eyebrow="Learning Journey" title="One Focus at a" script="Time">
         <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted">
           I am building my career in the open: focused learning every day and hands-on labs.
-          This page shows where I have been, what I am training in
+          This page shows where I have been, what I work on
           now, and where I am heading — as goals, not promises.
         </p>
       </PageHero>
@@ -56,7 +56,7 @@ export default function LearningJourneyPage() {
                   <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-ink">
                     {currentFocus.title},{" "}
                     <span className="font-script text-[1.3em] font-semibold leading-[0.95] tracking-normal text-gold">
-                      In Training
+                      Work
                     </span>
                   </h2>
                   <p className="mt-1 text-sm font-semibold text-muted">{currentFocus.status}</p>

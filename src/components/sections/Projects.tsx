@@ -28,7 +28,7 @@ export function Projects() {
             Learning Projects
           </h3>
           <p className="mx-auto mt-2 max-w-xl text-center text-sm text-muted">
-            Practical labs and training work — learning projects, not client delivery.
+            Practical labs and hands-on work — learning projects, not client delivery.
           </p>
         </Reveal>
 

@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Tariq Jameel — WordPress & Web Developer | Local SEO in Training";
+export const alt = "Tariq Jameel — WordPress & Web Developer | Local SEO Specialist";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -68,7 +68,7 @@ export default function OpenGraphImage() {
             fontFamily: "Arial, sans-serif",
           }}
         >
-          Local SEO Specialist in Training · Pakistan
+          Local SEO Specialist · Pakistan
         </div>
         <div
           style={{

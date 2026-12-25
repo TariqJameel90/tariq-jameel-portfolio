@@ -36,7 +36,7 @@ const contactLinks = [
 const honestyNotes = [
   "No listed prices — every project is quoted for its own scope, after we talk.",
   "I reply personally. I will not promise a response time I cannot keep.",
-  "Local SEO is my current training focus, and I will tell you plainly what I can and cannot do yet.",
+  "For Local SEO, I will look at your site and tell you plainly what work will help.",
 ];
 
 export default function ContactPage() {
@@ -91,7 +91,7 @@ export default function ContactPage() {
                   <p className="mt-1 inline-flex items-start gap-1.5 text-sm leading-relaxed text-muted">
                     <Search className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
                     <span>
-                      Currently training in Local SEO — happy to help with audits and basics.
+                      Local SEO work — audits, keyword research, and Google Business Profile.
                     </span>
                   </p>
                 </li>

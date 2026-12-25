@@ -27,13 +27,13 @@ const script = Caveat({
 });
 
 const description =
-  "Tariq Jameel is a WordPress & Web Developer in Pakistan, training in Local SEO and working as a DevOps Trainee. He builds complete business websites and keeps learning Linux, Docker, and modern web technologies.";
+  "Tariq Jameel is a WordPress & Web Developer and Local SEO Specialist in Pakistan, working in DevOps at Inara Technologies. He builds complete business websites and works with Linux, Docker, and modern web technologies.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   alternates: { canonical: "/" },
   title: {
-    default: "Tariq Jameel — WordPress & Web Developer | Local SEO in Training",
+    default: "Tariq Jameel — WordPress & Web Developer | Local SEO Specialist",
     template: "%s | Tariq Jameel",
   },
   description,
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     "Web Developer Pakistan",
     "Local SEO Specialist",
     "WordPress Developer Pakistan",
-    "Linux and DevOps Enthusiast",
+    "Linux and DevOps",
   ],
   authors: [{ name: profile.name }],
   creator: profile.name,

@@ -2,9 +2,9 @@
 
 export const currentFocus = {
   title: "Local SEO",
-  status: "In training — my current primary focus",
+  status: "A core part of my work",
   description:
-    "Right now I am training in Local SEO: how local businesses get found on Google, and how a website supports that. I practise through audits and hands-on exercises, and I am training in it until I can offer it with real confidence.",
+    "I work in Local SEO: how local businesses get found on Google, and how a website supports that — through audits, keyword research, on-page optimization, and Google Business Profile work.",
   practising: [
     "Keyword research for local businesses",
     "On-page SEO basics — titles, headings, and clear service pages",
@@ -42,23 +42,23 @@ export const journeyStages: JourneyStage[] = [
   },
   {
     period: "May 2026 – Present",
-    title: "DevOps Trainee at Inara Technologies",
+    title: "DevOps at Inara Technologies",
     description:
-      "My role grew into DevOps training: Linux, Docker, Kubernetes, and networking fundamentals, learned through hands-on labs and guided work.",
+      "My role grew into DevOps work: Linux, Docker, Kubernetes, and networking fundamentals, through hands-on labs and guided work.",
   },
   {
     period: "Now",
-    title: "Training in Local SEO",
+    title: "Local SEO Work",
     description:
-      "My current primary focus is Local SEO, while I keep deepening Linux and DevOps. One focus at a time, building step by step.",
+      "Local SEO is a core part of my work, alongside Linux and DevOps. One focus at a time, building step by step.",
   },
 ];
 
 export const nextGoals: { title: string; description: string }[] = [
   {
-    title: "Offer Local SEO with Confidence",
+    title: "Grow My Local SEO Work",
     description:
-      "Finish my Local SEO training through real practice, then offer it as a proper service — only when I can do it well.",
+      "Keep growing my Local SEO work through real audits and client projects, project by project.",
   },
   {
     title: "Stronger Linux, Docker & Kubernetes",
@@ -90,6 +90,6 @@ export const howILearn: { title: string; description: string }[] = [
   {
     title: "Clear About My Work",
     description:
-      "I am clear about what I offer and what I am still training in, so my learning stays visible and honest.",
+      "I am clear about the work I do and what each project needs, so everything stays visible and honest.",
   },
 ];

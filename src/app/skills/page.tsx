@@ -57,10 +57,10 @@ export default function SkillsPage() {
                 <Search className="h-5 w-5" aria-hidden="true" />
               </span>
               <p className="leading-relaxed text-ink">
-                <strong className="font-display">Right now, I am training in Local SEO.</strong>{" "}
+                <strong className="font-display">Local SEO is a core part of my work.</strong>{" "}
                 <span className="text-muted">
-                  It is my current primary learning focus — keyword research, on-page and
-                  technical basics, Search Console, and Google Business Profile.
+                  Keyword research, on-page and
+                  technical SEO, Search Console, and Google Business Profile — the work I do to help local businesses get found on Google.
                 </span>
               </p>
             </div>
@@ -94,7 +94,7 @@ export default function SkillsPage() {
               </span>
             </h2>
             <p className="mt-4 leading-relaxed text-muted">
-              I learn by building. Alongside my work and training, I set aside focused time every
+              I learn by building. Alongside my work, I set aside focused time every
               day and practise in hands-on labs — the same labs listed here as learning
               projects.
             </p>
