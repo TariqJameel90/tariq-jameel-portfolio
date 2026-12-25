@@ -75,13 +75,13 @@ export default function AboutPage() {
             fill
             priority
             sizes="47vw"
-            className="-scale-x-100 object-cover object-[50%_0%]"
+            className="object-cover object-[50%_0%]"
             style={{
               maskImage:
-                "linear-gradient(to left, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
+                "linear-gradient(to right, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(to left, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
+                "linear-gradient(to right, transparent 0%, black 32%), linear-gradient(to top, transparent 0%, black 10%)",
               WebkitMaskComposite: "source-in",
             }}
           />
@@ -122,7 +122,7 @@ export default function AboutPage() {
               fill
               priority
               sizes="100vw"
-              className="-scale-x-100 object-cover object-[50%_12%]"
+              className="object-cover object-[50%_12%]"
             />
             <div
               className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-bg to-transparent"
