@@ -1,6 +1,6 @@
 export interface Service {
   title: string;
-  status: "Available now" | "Basic assistance";
+  status: "Available now";
   description: string;
   /** Short checklist shown on the homepage card. */
   items: string[];
@@ -33,8 +33,8 @@ export const services: Service[] = [
       "Page layout and structure planned around your business",
       "Pages built with Elementor, easy for you to update later",
       "Mobile-friendly design that works on phones and computers",
-      "Contact form and map basics so customers can reach you",
-      "Basic on-page SEO setup — page titles and descriptions set up properly",
+      "Contact form and map setup so customers can reach you",
+      "On-page SEO setup — page titles and descriptions set up properly",
       "Launch help, so your website goes live correctly",
     ],
     whoItsFor:
@@ -53,9 +53,9 @@ export const services: Service[] = [
     items: [
       "WordPress updates",
       "Plugin configuration",
-      "Basic troubleshooting",
+      "Troubleshooting",
       "Website backups",
-      "Basic performance optimization",
+      "Performance optimization",
     ],
     longDescription:
       "Already have a WordPress website but no time to look after it? I can keep it updated and tidy — content changes, software updates, and small fixes — so you can focus on your business instead of your website settings.",
@@ -63,8 +63,8 @@ export const services: Service[] = [
       "Content updates — text, images, and new pages",
       "WordPress, theme, and plugin updates",
       "Backup checks, so a copy of your site exists",
-      "Small fixes and basic troubleshooting",
-      "Basic speed and housekeeping checks",
+      "Small fixes and troubleshooting",
+      "Speed and housekeeping checks",
     ],
     whoItsFor:
       "Website owners with an existing WordPress site who would rather not manage it themselves.",
@@ -80,7 +80,7 @@ export const services: Service[] = [
       "Keyword research",
       "On-page optimization",
       "Google Business Profile audits",
-      "Local SEO strategy basics",
+      "Local SEO strategy",
     ],
     longDescription:
       "I do Local SEO work for local businesses: audits that show where your site stands, keyword research for your services, on-page optimization, and Google Business Profile work — practical steps that help customers find you on Google.",
@@ -97,27 +97,27 @@ export const services: Service[] = [
     icon: "mapPin",
   },
   {
-    title: "Basic Linux & Docker Assistance",
-    status: "Basic assistance",
+    title: "Linux & Docker Support",
+    status: "Available now",
     description:
-      "Practical, basic-level help getting Linux and Docker environments set up and running. Not enterprise DevOps consulting.",
+      "Practical help getting Linux and Docker environments set up and running. Not enterprise DevOps consulting.",
     items: [
       "Linux environment setup",
       "Docker installation",
       "Docker Compose configuration",
-      "Basic container troubleshooting",
+      "Container troubleshooting",
     ],
     longDescription:
-      "I work with Linux and Docker every week, at Inara Technologies and in my own labs. I can offer basic, practice-level help with setup and learning support — clearly scoped as basic assistance, not enterprise DevOps consulting.",
+      "I work with Linux and Docker every week, at Inara Technologies and in my own labs. I offer practical help with setup and learning support — clearly scoped support, not enterprise DevOps consulting.",
     includes: [
-      "Basic Linux setup and everyday commands",
+      "Linux setup and everyday commands",
       "Docker installation and first containers",
-      "Docker Compose basics for simple multi-container setups",
-      "Basic container troubleshooting",
+      "Docker Compose for multi-container setups",
+      "Container troubleshooting",
       "Learning support if you are studying Linux or Docker yourself",
     ],
     whoItsFor:
-      "Students, beginners, and small setups that need basic Linux or Docker help — not large production infrastructure.",
+      "Students, beginners, and small setups that need Linux or Docker help — not large production infrastructure.",
     icon: "server",
   },
 ];
@@ -146,7 +146,7 @@ export const processSteps = [
 ] as const;
 
 export const notOfferedYet = [
-  "Enterprise DevOps consulting — my Linux and Docker help is basic-level only.",
+  "Enterprise DevOps consulting — my Linux and Docker work is practical setup and support.",
   "Promised Google rankings — no honest person can promise a specific position on Google.",
   "Complex custom web applications — I build WordPress websites, and I will say so clearly if your project needs something else.",
 ] as const;

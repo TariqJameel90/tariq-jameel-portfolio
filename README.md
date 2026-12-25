@@ -1,7 +1,7 @@
 # Tariq Jameel — Portfolio Website
 
 Premium personal portfolio for **Tariq Jameel** — WordPress & Web Developer | Local SEO
-Specialist in Training | Linux & DevOps Enthusiast (Pakistan).
+Specialist | Linux & DevOps (Pakistan).
 
 **Status:** Complete site, ready to publish — Home, About, Skills, Services, Projects,
 Experience, Learning Journey, Contact, Privacy Policy, and a custom 404. Cream + gold
@@ -63,7 +63,7 @@ See `.env.example` for the variable names (no real values are committed;
 All personal facts live in `src/data/` — edit there, not inside components:
 
 - `profile.ts` — name, title, email, social links, portrait, education
-- `skills.ts` — skill groups with honest proficiency labels
+- `skills.ts` — skill groups (technology names only)
 - `services.ts` — services (no prices; "Contact for a quote")
 - `projects.ts` — completed live projects + learning projects
 - `experience.ts` — Inara Technologies timeline
@@ -72,8 +72,8 @@ All personal facts live in `src/data/` — edit there, not inside components:
 
 ## Honesty rules
 
-- Skills are labelled Practical Experience / Basic Knowledge / Learning / Exploring (no percentages).
-- Local SEO is labelled "in training"; Linux/Docker help is basic assistance only.
+- Technologies are listed by name only, with no proficiency labels.
+- Services are presented as work Tariq does; no ranking guarantees.
 - No invented clients, testimonials, metrics, or certifications.
 - The contact form is honest in both modes: with
   `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` set it sends via Web3Forms to Tariq's inbox

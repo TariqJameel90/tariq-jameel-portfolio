@@ -31,7 +31,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "Keyword Research" },
       { name: "On-Page SEO" },
-      { name: "Technical SEO Basics" },
+      { name: "Technical SEO" },
       { name: "Google Search Console" },
       { name: "Google Business Profile" },
       { name: "Rank Math" },

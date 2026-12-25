@@ -7,8 +7,8 @@ export const currentFocus = {
     "I work in Local SEO: how local businesses get found on Google, and how a website supports that — through audits, keyword research, on-page optimization, and Google Business Profile work.",
   practising: [
     "Keyword research for local businesses",
-    "On-page SEO basics — titles, headings, and clear service pages",
-    "Technical SEO basics — site structure and indexation",
+    "On-page SEO — titles, headings, and clear service pages",
+    "Technical SEO — site structure and indexation",
     "Google Search Console — reading real search data",
     "Google Business Profile — categories, services, and completeness",
     "Rank Math — setup and on-page checks in WordPress",

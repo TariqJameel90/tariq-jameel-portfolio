@@ -7,7 +7,7 @@ import { CtaStrip } from "@/components/ui/CtaStrip";
 import { Reveal } from "@/components/ui/Reveal";
 
 const description =
-  "Services by Tariq Jameel: complete WordPress website development, website maintenance, Local SEO, and basic Linux & Docker assistance. Contact for a quote.";
+  "Services by Tariq Jameel: complete WordPress website development, website maintenance, Local SEO, and Linux & Docker support. Contact for a quote.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services" },

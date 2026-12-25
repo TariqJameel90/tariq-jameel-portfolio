@@ -28,7 +28,7 @@ export const featuredProjects: Project[] = [
       "Complete academy website, built end to end on WordPress with Elementor",
       "Course pages presenting Quran learning services for kids and adults",
       "Clear path for new students to get started",
-      "Basic SEO plugin setup for page titles and descriptions",
+      "SEO plugin setup for page titles and descriptions",
     ],
   },
   {

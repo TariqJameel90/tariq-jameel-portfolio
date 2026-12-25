@@ -33,7 +33,7 @@ export const experience: ExperienceItem[] = [
       "Building complete WordPress websites with Elementor",
       "Page layout and content structure for business websites",
       "Mobile-friendly, responsive design",
-      "Website configuration and basic on-page SEO setup",
+      "Website configuration and on-page SEO setup",
     ],
   },
 ];

@@ -8,7 +8,7 @@ const serviceOptions = [
   "WordPress Website Development",
   "Website Maintenance & Updates",
   "Local SEO",
-  "Basic Linux & Docker Assistance",
+  "Linux & Docker Support",
   "Something else",
 ] as const;
 
